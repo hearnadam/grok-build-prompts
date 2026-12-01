@@ -61,7 +61,7 @@ Options:
       --oauth
           Force browser (loopback) login when the welcome screen authenticates
       --output-format <OUTPUT_FORMAT>
-          Output format for headless mode [default: plain] [possible values: plain, json, streaming-json, streaming-messages-json]
+          Output format for headless mode [default: plain] [possible values: plain, json, streaming-json, streaming-messages-json, stream-json]
   -p, --single [<PROMPT>]
           Single-turn prompt. Prints the response to stdout and exits
       --permission-mode <MODE>
@@ -81,11 +81,13 @@ Options:
   -s, --session-id <SESSION_ID>
           Use a specific session UUID for a new conversation
       --sandbox <PROFILE>
-          Sandbox profile for filesystem and network access [env: GROK_SANDBOX=]
+          Sandbox profile for filesystem and network access, or `enabled` / `disabled` [env: GROK_SANDBOX=]
+      --system-prompt <PROMPT_OR_PATH>
+          Override the agent's system prompt with a file's text, or with the value itself
       --system-prompt-file <PATH>
           Override the agent's system prompt with the text of a file
       --system-prompt-override <PROMPT>
-          Override the agent's system prompt (compat alias: --system-prompt)
+          Override the agent's system prompt
       --tools <TOOLS>
           Built-in tools to allow (comma-separated)
   -v, --version
