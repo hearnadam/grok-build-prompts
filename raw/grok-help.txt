@@ -29,7 +29,7 @@ Options:
       --disable-web-search
           Disable web search and web fetch tools
       --disallowed-tools <TOOLS>
-          Built-in tools to remove (comma-separated)
+          Built-in tools to remove (comma-separated, repeatable; the lists join)
       --fork-session
           When resuming, create a new session ID instead of reusing the original
       --fullscreen
@@ -89,7 +89,7 @@ Options:
       --system-prompt-override <PROMPT>
           Override the agent's system prompt
       --tools <TOOLS>
-          Built-in tools to allow (comma-separated)
+          Built-in tools to allow (comma-separated, repeatable; the lists join)
   -v, --version
           Print version
       --verbatim
