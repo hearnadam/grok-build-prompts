@@ -5,8 +5,8 @@
     "length": 662,
     "source": {
       "kind": "rust-slice",
-      "offset": 145517885,
-      "refOffset": 181976192,
+      "offset": 145329545,
+      "refOffset": 181738048,
       "length": 667
     },
     "preview": "Your task is to produce a faithful, concise summary of the conversation so far so that a successor assistant can continue the work seamlessly after the earlier "

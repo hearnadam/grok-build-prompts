@@ -7,7 +7,7 @@ Arguments:
 
 Options:
       --add-dir <DIR>
-          Also work in this folder, beside the working directory (repeatable)
+          Also work in this folder, in addition to the working directory (repeatable)
       --agent <NAME>
           Agent name or definition file path
       --agents <JSON>
