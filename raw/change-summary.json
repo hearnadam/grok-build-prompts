@@ -1,6 +1,6 @@
 {
-  "fromVersion": "grok 1.0.98 (11c359439e88)",
-  "toVersion": "grok 1.0.100 (a43f92cc35ed)",
+  "fromVersion": "grok 1.0.100 (a43f92cc35ed)",
+  "toVersion": "grok 1.0.104 (c886b8920efa)",
   "totals": {
     "added": 0,
     "removed": 0,

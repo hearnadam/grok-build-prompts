@@ -27,9 +27,9 @@ The scripts write:
 
 <!-- BEGIN GENERATED CATALOG -->
 
-Source binary: vendor/grok/1.0.100/grok
-Grok Build: grok 1.0.100 (a43f92cc35ed)
-Previous generated version: grok 1.0.98 (11c359439e88)
+Source binary: vendor/grok/1.0.104/grok
+Grok Build: grok 1.0.104 (c886b8920efa)
+Previous generated version: grok 1.0.100 (a43f92cc35ed)
 
 Change summary:
 - Added: 0
