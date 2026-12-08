@@ -3,132 +3,132 @@
     "segname": "__TEXT",
     "sectname": "__text",
     "addr": "0x100000e00",
-    "size": 139987328,
+    "size": 140188092,
     "offset": 3584
   },
   {
     "segname": "__TEXT",
     "sectname": "__stubs",
-    "addr": "0x108581780",
+    "addr": "0x1085b27bc",
     "size": 5736,
-    "offset": 139990912
+    "offset": 140191676
   },
   {
     "segname": "__TEXT",
     "sectname": "__stub_helper",
-    "addr": "0x108582de8",
+    "addr": "0x1085b3e24",
     "size": 5760,
-    "offset": 139996648
+    "offset": 140197412
   },
   {
     "segname": "__TEXT",
     "sectname": "__const",
-    "addr": "0x108585000",
-    "size": 20506712,
-    "offset": 140005376
+    "addr": "0x1085b6000",
+    "size": 20394968,
+    "offset": 140206080
   },
   {
     "segname": "__TEXT",
     "sectname": "__cstring",
-    "addr": "0x109913860",
-    "size": 645031,
-    "offset": 160512096
+    "addr": "0x1099293e0",
+    "size": 645287,
+    "offset": 160601056
   },
   {
     "segname": "__TEXT",
     "sectname": "__gcc_except_tab",
-    "addr": "0x1099b1008",
+    "addr": "0x1099c6c88",
     "size": 9752,
-    "offset": 161157128
+    "offset": 161246344
   },
   {
     "segname": "__TEXT",
     "sectname": "__ustring",
-    "addr": "0x1099b3620",
+    "addr": "0x1099c92a0",
     "size": 28,
-    "offset": 161166880
+    "offset": 161256096
   },
   {
     "segname": "__TEXT",
     "sectname": "__unwind_info",
-    "addr": "0x1099b363c",
-    "size": 2031368,
-    "offset": 161166908
+    "addr": "0x1099c92bc",
+    "size": 2034272,
+    "offset": 161256124
   },
   {
     "segname": "__TEXT",
     "sectname": "__eh_frame",
-    "addr": "0x109ba3548",
-    "size": 16173648,
-    "offset": 163198280
+    "addr": "0x109bb9d20",
+    "size": 16208704,
+    "offset": 163290400
   },
   {
     "segname": "__DATA_CONST",
     "sectname": "__mod_init_func",
-    "addr": "0x10ab10000",
+    "addr": "0x10ab30000",
     "size": 24,
-    "offset": 179372032
+    "offset": 179503104
   },
   {
     "segname": "__DATA_CONST",
     "sectname": "__const",
-    "addr": "0x10ab10020",
-    "size": 7449120,
-    "offset": 179372064
+    "addr": "0x10ab30020",
+    "size": 7443984,
+    "offset": 179503136
   },
   {
     "segname": "__DATA_CONST",
     "sectname": "__got",
-    "addr": "0x10b22aa40",
+    "addr": "0x10b249630",
     "size": 168,
-    "offset": 186821184
+    "offset": 186947120
   },
   {
     "segname": "__DATA",
     "sectname": "__la_symbol_ptr",
-    "addr": "0x10b22c000",
+    "addr": "0x10b24c000",
     "size": 3824,
-    "offset": 186826752
+    "offset": 186957824
   },
   {
     "segname": "__DATA",
     "sectname": "__data",
-    "addr": "0x10b22cef0",
-    "size": 303704,
-    "offset": 186830576
+    "addr": "0x10b24cef0",
+    "size": 303928,
+    "offset": 186961648
   },
   {
     "segname": "__DATA",
     "sectname": "__thread_vars",
-    "addr": "0x10b277148",
-    "size": 3744,
-    "offset": 187134280
+    "addr": "0x10b297228",
+    "size": 3768,
+    "offset": 187265576
   },
   {
     "segname": "__DATA",
     "sectname": "__thread_data",
-    "addr": "0x10b277fe8",
+    "addr": "0x10b2980e0",
     "size": 3385,
-    "offset": 187138024
+    "offset": 187269344
   },
   {
     "segname": "__DATA",
     "sectname": "__thread_bss",
-    "addr": "0x10b278d28",
-    "size": 5416,
+    "addr": "0x10b298e20",
+    "size": 5440,
     "offset": 0
   },
   {
     "segname": "__DATA",
     "sectname": "__bss",
-    "addr": "0x10b27a250",
+    "addr": "0x10b29a360",
     "size": 95920,
     "offset": 0
   },
   {
     "segname": "__DATA",
     "sectname": "__common",
-    "addr": "0x10b292000",
+    "addr": "0x10b2b2000",
     "size": 1107322,
     "offset": 0
   }
