@@ -1,14 +1,1 @@
-[
-  {
-    "name": "your-task-is-to-produce-a-faithful-concise-summary-of-the-conversation-s",
-    "category": "prompt",
-    "length": 662,
-    "source": {
-      "kind": "rust-slice",
-      "offset": 145450573,
-      "refOffset": 181893480,
-      "length": 667
-    },
-    "preview": "Your task is to produce a faithful, concise summary of the conversation so far so that a successor assistant can continue the work seamlessly after the earlier "
-  }
-]
+[]

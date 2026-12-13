@@ -27,15 +27,15 @@ The scripts write:
 
 <!-- BEGIN GENERATED CATALOG -->
 
-Source binary: vendor/grok/1.0.106/grok
-Grok Build: grok 1.0.106 (f5c6f2a85b5a)
-Previous generated version: grok 1.0.104 (c886b8920efa)
+Source binary: vendor/grok/1.0.112/grok
+Grok Build: grok 1.0.112 (87734434fd21)
+Previous generated version: grok 1.0.106 (f5c6f2a85b5a)
 
 Change summary:
 - Added: 0
 - Changed: 0
-- Removed: 0
-- Unchanged: 1
+- Removed: 1
+- Unchanged: 0
 
 ### Added
 
@@ -47,7 +47,7 @@ Change summary:
 
 ### Removed
 
-- (none)
+- [your-task-is-to-produce-a-faithful-concise-summary-of-the-conversation-s](prompts/your-task-is-to-produce-a-faithful-concise-summary-of-the-conversation-s.md)
 
 Notes:
 - The extractor dynamically parses Mach-O sections and uses Rust string-slice records for native prompt components.
@@ -56,7 +56,7 @@ Notes:
 
 ## Prompts
 
-- [your-task-is-to-produce-a-faithful-concise-summary-of-the-conversation-s](prompts/your-task-is-to-produce-a-faithful-concise-summary-of-the-conversation-s.md)
+- (none)
 
 ## Subagents
 
