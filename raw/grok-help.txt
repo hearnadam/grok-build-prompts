@@ -30,6 +30,8 @@ Options:
           Disable web search and web fetch tools
       --disallowed-tools <TOOLS>
           Built-in tools to remove (comma-separated, repeatable; the lists join)
+      --fork [<SESSION_ID_OR_TITLE>]
+          Fork a session by ID or title into a new session, or the most recent if omitted
       --fork-session
           When resuming, create a new session ID instead of reusing the original
       --fullscreen

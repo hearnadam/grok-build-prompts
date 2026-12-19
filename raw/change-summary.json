@@ -1,20 +1,14 @@
 {
-  "fromVersion": "grok 1.0.106 (f5c6f2a85b5a)",
-  "toVersion": "grok 1.0.112 (87734434fd21)",
+  "fromVersion": "grok 1.0.112 (87734434fd21)",
+  "toVersion": "grok 1.0.116 (d45bc0d81417)",
   "totals": {
     "added": 0,
-    "removed": 1,
+    "removed": 0,
     "changed": 0,
     "unchanged": 0
   },
   "added": [],
-  "removed": [
-    {
-      "category": "prompt",
-      "name": "your-task-is-to-produce-a-faithful-concise-summary-of-the-conversation-s",
-      "path": "prompts/your-task-is-to-produce-a-faithful-concise-summary-of-the-conversation-s.md"
-    }
-  ],
+  "removed": [],
   "changed": [],
   "unchanged": []
 }
