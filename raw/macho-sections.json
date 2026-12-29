@@ -3,132 +3,132 @@
     "segname": "__TEXT",
     "sectname": "__text",
     "addr": "0x100000e00",
-    "size": 144354152,
+    "size": 164147432,
     "offset": 3584
   },
   {
     "segname": "__TEXT",
     "sectname": "__stubs",
-    "addr": "0x1089ab968",
-    "size": 5784,
-    "offset": 144357736
+    "addr": "0x109c8bee8",
+    "size": 5796,
+    "offset": 164151016
   },
   {
     "segname": "__TEXT",
     "sectname": "__stub_helper",
-    "addr": "0x1089ad000",
-    "size": 5808,
-    "offset": 144363520
+    "addr": "0x109c8d58c",
+    "size": 5820,
+    "offset": 164156812
   },
   {
     "segname": "__TEXT",
     "sectname": "__const",
-    "addr": "0x1089af000",
-    "size": 20993960,
-    "offset": 144371712
+    "addr": "0x109c8f000",
+    "size": 22363032,
+    "offset": 164163584
   },
   {
     "segname": "__TEXT",
     "sectname": "__cstring",
-    "addr": "0x109db47a8",
-    "size": 1110223,
-    "offset": 165365672
+    "addr": "0x10b1e2b98",
+    "size": 1136858,
+    "offset": 186526616
   },
   {
     "segname": "__TEXT",
     "sectname": "__gcc_except_tab",
-    "addr": "0x109ec3878",
-    "size": 10796,
-    "offset": 166475896
+    "addr": "0x10b2f8474",
+    "size": 10780,
+    "offset": 187663476
   },
   {
     "segname": "__TEXT",
     "sectname": "__ustring",
-    "addr": "0x109ec62a4",
+    "addr": "0x10b2fae90",
     "size": 28,
-    "offset": 166486692
+    "offset": 187674256
   },
   {
     "segname": "__TEXT",
     "sectname": "__unwind_info",
-    "addr": "0x109ec62c0",
-    "size": 2108720,
-    "offset": 166486720
+    "addr": "0x10b2faeac",
+    "size": 2599248,
+    "offset": 187674284
   },
   {
     "segname": "__TEXT",
     "sectname": "__eh_frame",
-    "addr": "0x10a0c8ff0",
-    "size": 16832952,
-    "offset": 168595440
+    "addr": "0x10b575800",
+    "size": 23485844,
+    "offset": 190273536
   },
   {
     "segname": "__DATA_CONST",
     "sectname": "__mod_init_func",
-    "addr": "0x10b0d8000",
+    "addr": "0x10cbdc000",
     "size": 24,
-    "offset": 185434112
+    "offset": 213762048
   },
   {
     "segname": "__DATA_CONST",
     "sectname": "__const",
-    "addr": "0x10b0d8020",
-    "size": 6710208,
-    "offset": 185434144
+    "addr": "0x10cbdc020",
+    "size": 8427536,
+    "offset": 213762080
   },
   {
     "segname": "__DATA_CONST",
     "sectname": "__got",
-    "addr": "0x10b73e3e0",
-    "size": 168,
-    "offset": 192144352
+    "addr": "0x10d3e5830",
+    "size": 176,
+    "offset": 222189616
   },
   {
     "segname": "__DATA",
     "sectname": "__la_symbol_ptr",
-    "addr": "0x10b740000",
-    "size": 3856,
-    "offset": 192151552
+    "addr": "0x10d3e8000",
+    "size": 3864,
+    "offset": 222199808
   },
   {
     "segname": "__DATA",
     "sectname": "__data",
-    "addr": "0x10b740f10",
-    "size": 340032,
-    "offset": 192155408
+    "addr": "0x10d3e8f20",
+    "size": 337072,
+    "offset": 222203680
   },
   {
     "segname": "__DATA",
     "sectname": "__thread_vars",
-    "addr": "0x10b793f50",
-    "size": 4200,
-    "offset": 192495440
+    "addr": "0x10d43b3d0",
+    "size": 4320,
+    "offset": 222540752
   },
   {
     "segname": "__DATA",
     "sectname": "__thread_data",
-    "addr": "0x10b794fb8",
-    "size": 4136,
-    "offset": 192499640
+    "addr": "0x10d43c4b0",
+    "size": 4520,
+    "offset": 222545072
   },
   {
     "segname": "__DATA",
     "sectname": "__thread_bss",
-    "addr": "0x10b795fe0",
-    "size": 5056,
+    "addr": "0x10d43d658",
+    "size": 5048,
     "offset": 0
   },
   {
     "segname": "__DATA",
     "sectname": "__bss",
-    "addr": "0x10b7973a0",
-    "size": 96024,
+    "addr": "0x10d43ea10",
+    "size": 95880,
     "offset": 0
   },
   {
     "segname": "__DATA",
     "sectname": "__common",
-    "addr": "0x10b7af000",
+    "addr": "0x10d456800",
     "size": 1107322,
     "offset": 0
   }
